@@ -1,0 +1,4 @@
+{%- if site.data.brand.logo -%}
+<img src="{{ site.data.brand.logo | relative_url | escape }}" alt="" style="max-width: 3em; max-height: 1.25em; vertical-align: middle; margin-right: .4em" />
+{%- endif -%}
+{{- include.heading | default: site.data.brand.title | default: site.title | escape -}}

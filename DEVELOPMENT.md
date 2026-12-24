@@ -18,8 +18,12 @@ jigyll serve
 jigyll build
 ```
 
-That's everything required to run, preview, and build the site. The CMS below
-is not needed for development.
+In each copy, review `_data/brand.yml` before publishing: the whole file
+is public. Keep `brand_version: 1` alone for the demo design and site-slug
+mail defaults, or add your `title`, a local `logo` such as `/assets/logo.png`
+and a quoted accent (`colors: {primary: "#185470"}`). Replace sample copy,
+URLs and the separate share image in `_config.yml`. Build into an empty
+directory (`jigyll build -d "$(mktemp -d)"`) and check home and inner pages.
 
 ## Content editing (optional)
 

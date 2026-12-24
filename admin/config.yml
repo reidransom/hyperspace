@@ -27,13 +27,13 @@ collections:
         label: "Home page"
         file: "index.html"
         fields:
-          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Home title override", name: "title", widget: "string", required: false }
           - { label: "SEO description", name: "description", widget: "text" }
           - label: "Intro"
             name: "intro"
             widget: "object"
             fields:
-              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Heading override", name: "heading", widget: "string", required: false }
               - { label: "Text", name: "text", widget: "richtext", hint: "Inline HTML (links, `<br />`) is allowed here." }
               - { label: "Button label", name: "button_label", widget: "string" }
               - { label: "Button URL", name: "button_url", widget: "string" }

@@ -1,11 +1,9 @@
 ---
 layout: home
-title: Hyperspace
 description: A fun, blocky, one-page responsive site template by HTML5 UP, converted to Jekyll.
 
 # Intro section
 intro:
-  heading: Hyperspace
   text: >-
     Just another fine responsive site template designed by <a href="http://html5up.net">HTML5 UP</a><br />
     and released for free under the <a href="http://html5up.net/license">Creative Commons</a>.
@@ -27,7 +25,7 @@ contact:
 				<!-- Intro -->
 					<section id="intro" class="wrapper style1 fullscreen fade-up">
 						<div class="inner">
-							<h1>{{ page.intro.heading }}</h1>
+							<h1>{% include identity.html heading=page.intro.heading %}</h1>
 							<p>{{ page.intro.text }}</p>
 							<ul class="actions">
 								<li><a href="{{ page.intro.button_url }}" class="button scrolly">{{ page.intro.button_label }}</a></li>
